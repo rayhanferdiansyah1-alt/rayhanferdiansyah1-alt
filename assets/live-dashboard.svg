@@ -24,7 +24,7 @@
       <rect width="216" height="96" rx="16" class="card"/>
       <rect width="4" height="96" rx="2" fill="#2dd4bf"/>
       <text x="22" y="31" class="label">PUBLIC REPOS</text>
-      <text x="22" y="70" class="value">3</text>
+      <text x="22" y="70" class="value">2</text>
     </g>
     <g transform="translate(264 72)">
       <rect width="216" height="96" rx="16" class="card"/>
@@ -42,30 +42,30 @@
       <rect width="216" height="96" rx="16" class="card"/>
       <rect width="4" height="96" rx="2" fill="#fbbf24"/>
       <text x="22" y="31" class="label">CONTRIBUTIONS 2026</text>
-      <text x="22" y="70" class="value">153</text>
+      <text x="22" y="70" class="value">40</text>
     </g>
   <text x="28" y="199" class="label">LANGUAGE DISTRIBUTION ACROSS OWNED PUBLIC REPOSITORIES</text>
   
             <text x="28" y="227" class="language">Dart</text>
             <rect x="180" y="216" width="735" height="12" rx="6" class="track"/>
-            <rect x="180" y="216" width="288.9" height="12" rx="6" fill="#00B4AB"/>
-            <text x="972" y="227" text-anchor="end" class="percent">39.3%</text>
-            <text x="28" y="256" class="language">CSS</text>
+            <rect x="180" y="216" width="704.9" height="12" rx="6" fill="#00B4AB"/>
+            <text x="972" y="227" text-anchor="end" class="percent">95.9%</text>
+            <text x="28" y="256" class="language">Python</text>
             <rect x="180" y="245" width="735" height="12" rx="6" class="track"/>
-            <rect x="180" y="245" width="181.5" height="12" rx="6" fill="#663399"/>
-            <text x="972" y="256" text-anchor="end" class="percent">24.7%</text>
-            <text x="28" y="285" class="language">HTML</text>
+            <rect x="180" y="245" width="27.2" height="12" rx="6" fill="#3572A5"/>
+            <text x="972" y="256" text-anchor="end" class="percent">3.7%</text>
+            <text x="28" y="285" class="language">Swift</text>
             <rect x="180" y="274" width="735" height="12" rx="6" class="track"/>
-            <rect x="180" y="274" width="172.0" height="12" rx="6" fill="#e34c26"/>
-            <text x="972" y="285" text-anchor="end" class="percent">23.4%</text>
-            <text x="28" y="314" class="language">JavaScript</text>
+            <rect x="180" y="274" width="2.2" height="12" rx="6" fill="#F05138"/>
+            <text x="972" y="285" text-anchor="end" class="percent">0.3%</text>
+            <text x="28" y="314" class="language">Kotlin</text>
             <rect x="180" y="303" width="735" height="12" rx="6" class="track"/>
-            <rect x="180" y="303" width="79.4" height="12" rx="6" fill="#f1e05a"/>
-            <text x="972" y="314" text-anchor="end" class="percent">10.8%</text>
-            <text x="28" y="343" class="language">Python</text>
+            <rect x="180" y="303" width="0.0" height="12" rx="6" fill="#A97BFF"/>
+            <text x="972" y="314" text-anchor="end" class="percent">0.0%</text>
+            <text x="28" y="343" class="language">Objective-C</text>
             <rect x="180" y="332" width="735" height="12" rx="6" class="track"/>
-            <rect x="180" y="332" width="11.0" height="12" rx="6" fill="#3572A5"/>
-            <text x="972" y="343" text-anchor="end" class="percent">1.5%</text>
+            <rect x="180" y="332" width="0.0" height="12" rx="6" fill="#438eff"/>
+            <text x="972" y="343" text-anchor="end" class="percent">0.0%</text>
   <text x="28" y="370" class="footer">Source: GitHub GraphQL API</text>
-  <text x="972" y="370" text-anchor="end" class="footer">Updated 21 Dec 2026 · 05:38 UTC</text>
+  <text x="972" y="370" text-anchor="end" class="footer">Updated 21 Dec 2026 · 21:26 UTC</text>
 </svg>
