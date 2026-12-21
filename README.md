@@ -29,8 +29,8 @@
 
 <div align="center">
   <img
-    src="https://skillicons.dev/icons?i=laravel,mysql,php,js,html,css,linux,git,py&theme=dark&perline=9"
-    alt="PHP, Laravel, MySQL, JavaScript, HTML, CSS, Linux, and Git"
+    src="https://skillicons.dev/icons?i=laravel,mysql,php,js,flutter,dart,firebase,supabase,linux,git,py&theme=dark&perline=11"
+    alt="Laravel, MySQL, PHP, JavaScript, Flutter, Dart, Firestore (Firebase), Supabase, Linux, Git, and Python"
   />
 </div>
 
